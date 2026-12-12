@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="docs/images/felixsoccer-mark.svg" width="80" alt="FelixSoccer">
+  <img src="docs/images/felixsoccer.png" width="160" alt="FelixSoccer · 戴着耳机追足球的英短蓝猫">
   <h1>FelixSoccer</h1>
   <p><strong>把自己拍的足球比赛，变成可以回放的二维战术板</strong></p>
   <p>离线录像分析 · 球员跑位轨迹 · 活动热区图</p>
