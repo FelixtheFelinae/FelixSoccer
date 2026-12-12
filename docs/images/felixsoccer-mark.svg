@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+  <title id="title">FelixSoccer · 足球与跑位路线</title>
+  <rect width="96" height="96" rx="20" fill="#123542"/>
+  <g fill="none" stroke="#66e5b1" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M19 39Q37 9 72 26" stroke-dasharray="6 10"/>
+    <path d="M58 20Q66 22 76 28L63 33M76 28L71 14"/>
+  </g>
+  <circle cx="41" cy="59" r="24" fill="#f3faf8"/>
+  <g fill="#123542" stroke="#123542" stroke-width="2" stroke-linejoin="round">
+    <path d="M41 50L50 56L47 66H35L32 56Z"/>
+    <path d="M41 50V40M50 56L60 53M47 66L53 75M35 66L29 75M32 56L22 53" fill="none"/>
+    <path d="M34 36L41 41L48 36M17 59L23 53L21 45M61 45L59 53L65 59M58 76L52 74L49 82M33 82L30 74L24 76"/>
+  </g>
+</svg>
